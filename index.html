@@ -19,14 +19,12 @@
   body{font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
   h1,h2,h3,.serif{font-family:"Playfair Display","Hind Siliguri",Georgia,serif}
   @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes glow{0%,100%{filter:drop-shadow(0 0 4px rgba(232,199,102,.9))}50%{filter:drop-shadow(0 0 12px rgba(232,199,102,1))}}
   .rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
   .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}.d5{animation-delay:.5s}
 
   /* ---------- Hero ---------- */
   .hero{position:relative;overflow:hidden;color:#fff;text-align:center;
-    background:radial-gradient(900px 420px at 50% -10%,#147a58 0%,transparent 60%),
-               linear-gradient(165deg,var(--emerald-800) 0%,var(--emerald-900) 52%,var(--emerald-950) 100%);
+    background:linear-gradient(165deg,var(--emerald-800) 0%,var(--emerald-900) 52%,var(--emerald-950) 100%);
     padding:56px 20px 0}
   .hero::before{content:"";position:absolute;inset:0;opacity:.10;pointer-events:none;
     background:radial-gradient(circle at 18% 22%,var(--gold-light) 0 2px,transparent 3px),
@@ -38,7 +36,7 @@
   .hero h1 em{font-style:normal;color:var(--gold-light)}
   .hero .sub{color:var(--emerald-100);max-width:560px;margin:0 auto;position:relative;font-size:1.02rem}
   .date-pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px auto 8px;position:relative}
-  .pill{background:rgba(255,255,255,.10);border:1px solid rgba(232,199,102,.45);backdrop-filter:blur(6px);
+  .pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);
     padding:8px 16px;border-radius:999px;font-size:.92rem;color:#fff}
   .pill strong{color:var(--gold-light);font-weight:600}
   .skyline{display:block;width:100%;height:110px;margin-top:18px;position:relative}
@@ -46,19 +44,19 @@
 
   /* ---------- Layout ---------- */
   .wrap{max-width:860px;margin:0 auto;padding:0 18px 10px}
-  .ramadan{display:none;margin:-14px auto 18px;position:relative;z-index:3;background:linear-gradient(90deg,#8a6d0b,var(--gold),#8a6d0b);
+  .ramadan{display:none;margin:-14px auto 18px;position:relative;z-index:3;background:var(--gold-soft);
     color:#231a00;border-radius:14px;padding:13px 18px;text-align:center;font-weight:600;box-shadow:var(--card-shadow)}
   .ramadan.show{display:block}
 
   .countdown-card{margin:-14px auto 22px;position:relative;z-index:2;background:var(--paper);border:1px solid #eadfbc;
-    border-top:4px solid var(--gold);border-radius:var(--radius);box-shadow:var(--card-shadow);padding:26px 22px;text-align:center}
-  .countdown-card .label{letter-spacing:.22em;text-transform:uppercase;font-size:.74rem;color:var(--emerald-700);font-weight:700}
+    border-top:2px solid var(--gold);border-radius:var(--radius);box-shadow:var(--card-shadow);padding:26px 22px;text-align:center}
+  .countdown-card .label{font-size:.85rem;color:var(--emerald-700);font-weight:600}
   .next-name{font-size:clamp(1.9rem,5vw,2.7rem);color:var(--emerald-900);margin:4px 0 0}
   .next-name span{color:var(--gold);font-size:.62em;vertical-align:middle}
   .next-time{color:var(--muted);font-size:1rem}
-  .countdown{font-family:"Playfair Display",Georgia,serif;font-variant-numeric:tabular-nums;font-weight:800;
+  .countdown{font-family:"Playfair Display",Georgia,serif;font-variant-numeric:tabular-nums;font-weight:700;
     font-size:clamp(2.6rem,9vw,4.2rem);color:var(--emerald-800);letter-spacing:.04em;line-height:1.15;margin-top:6px}
-  .countdown small{display:block;font-family:"Hind Siliguri",sans-serif;font-size:.78rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .countdown small{display:block;font-family:"Hind Siliguri",sans-serif;font-size:.85rem;font-weight:500;color:var(--muted)}
 
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   @media(max-width:720px){.grid{grid-template-columns:1fr}}
@@ -75,8 +73,8 @@
   .prayer-row .en{font-weight:600;font-size:1.05rem;color:var(--emerald-950)}
   .prayer-row .ar{color:var(--muted);font-size:.92rem}
   .prayer-row .time{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.22rem;color:var(--emerald-900);font-variant-numeric:tabular-nums;text-align:right}
-  .badge{display:none;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
-  .prayer-row.is-current{background:linear-gradient(90deg,#e6f3ea,#fdf6d8);border-color:var(--gold)}
+  .badge{display:none;font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
+  .prayer-row.is-current{background:#eef6ee;border-color:var(--gold)}
   .prayer-row.is-current .badge.badge-current{display:inline-block;background:var(--emerald-700);color:#fff}
   .prayer-row.is-next{border-color:var(--emerald-500);background:#eef8f1}
   .prayer-row.is-next .badge.badge-next{display:inline-block;background:var(--gold);color:#231a00}
@@ -86,7 +84,6 @@
   /* ---------- Sun arc ---------- */
   .sun-wrap{text-align:center}
   .sun-wrap svg{width:100%;max-width:340px;height:auto}
-  #sunDot{animation:glow 3s ease-in-out infinite}
   .sun-times{display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);margin-top:2px}
   .sun-times strong{display:block;color:var(--emerald-900);font-size:.98rem}
   .sun-progress-text{margin-top:12px;font-weight:600;color:var(--emerald-800)}
@@ -103,7 +100,7 @@
   <h1 class="rise d1">Dhaka <em>Prayer Time</em></h1>
   <p class="sub rise d2">Today&rsquo;s five daily prayers for Dhaka, Bangladesh — with the next prayer, a live countdown, the Hijri date and the sun&rsquo;s journey across the sky.</p>
   <div class="date-pills rise d3">
-    <span class="pill">📍 <strong>Dhaka</strong>, Bangladesh</span>
+    <span class="pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><strong>Dhaka</strong>, Bangladesh</span>
     <span class="pill" id="gregorianDate">Loading date…</span>
     <span class="pill" id="hijriDate">Loading Hijri date…</span>
   </div>
@@ -117,7 +114,7 @@
 </header>
 
 <main class="wrap">
-  <div class="ramadan rise" id="ramadanBanner" role="status">🌙 Ramadan Mubarak — Iftar at Maghrib time (<span id="ramadanIftar">—</span>). May your fasts and prayers be accepted.</div>
+  <div class="ramadan rise" id="ramadanBanner" role="status">Ramadan Mubarak — Iftar at Maghrib time (<span id="ramadanIftar">—</span>). May your fasts and prayers be accepted.</div>
 
   <section class="countdown-card rise d2" aria-live="off">
     <div class="label">Next Prayer</div>
@@ -145,20 +142,13 @@
       <p class="hint">From Fajr to Maghrib — where the day stands right now.</p>
       <div class="sun-wrap">
         <svg viewBox="0 0 340 190" role="img" aria-label="Sun arc progress from Fajr to Maghrib">
-          <defs>
-            <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#0f6b4f"/><stop offset=".55" stop-color="#c9a227"/><stop offset="1" stop-color="#b3541e"/>
-            </linearGradient>
-          </defs>
           <path d="M30,165 A140,140 0 0 1 310,165" fill="none" stroke="#e7dfc4" stroke-width="10" stroke-linecap="round"/>
-          <path id="sunArcProgress" d="M30,165 A140,140 0 0 1 310,165" fill="none" stroke="url(#arcGrad)" stroke-width="10" stroke-linecap="round"/>
+          <path id="sunArcProgress" d="M30,165 A140,140 0 0 1 310,165" fill="none" stroke="#0f6b4f" stroke-width="10" stroke-linecap="round"/>
           <line x1="14" y1="165" x2="326" y2="165" stroke="#d8cf9f" stroke-width="2" stroke-dasharray="4 5"/>
           <g id="sunDot">
             <circle r="17" fill="#e8c766" opacity=".35"/>
             <circle r="10" fill="#e8c766" stroke="#c9a227" stroke-width="2"/>
           </g>
-          <text x="30" y="188" text-anchor="middle" font-size="12" fill="#6b7f76">Fajr</text>
-          <text x="310" y="188" text-anchor="middle" font-size="12" fill="#6b7f76">Maghrib</text>
         </svg>
         <div class="sun-times">
           <span>Fajr<strong id="arcFajr">—</strong></span>
@@ -166,7 +156,7 @@
         </div>
         <p class="sun-progress-text" id="sunProgressText">—</p>
       </div>
-      <div class="note">🕌 Arrive a few minutes early — the times above mark the start of each prayer. Jumu&rsquo;ah replaces Dhuhr on Fridays. Timetable follows the standard published Dhaka schedule; allow ±2 minutes.</div>
+      <div class="note">Arrive a few minutes early — the times above mark the start of each prayer. Jumu&rsquo;ah replaces Dhuhr on Fridays. Timetable follows the standard published Dhaka schedule; allow ±2 minutes.</div>
     </section>
   </div>
 </main>
@@ -272,7 +262,7 @@
   } catch(e){
     try { hijriText = new Intl.DateTimeFormat("en-TN-u-ca-islamic", {day:"numeric", month:"long", year:"numeric"}).format(today); } catch(e2){ hijriText = ""; }
   }
-  document.getElementById("hijriDate").innerHTML = hijriText ? ("🌙 <strong>Hijri:</strong>&nbsp;" + hijriText) : "Hijri date unavailable";
+  document.getElementById("hijriDate").innerHTML = hijriText ? ("<strong>Hijri:</strong>&nbsp;" + hijriText) : "Hijri date unavailable";
   if (hijriMonth === 9) document.getElementById("ramadanBanner").classList.add("show");
 
   /* Next / current prayer */
